@@ -9,8 +9,6 @@ server. Full source and all rights are transferred with this handover.
 ```
 registration-box/     Sign-up / registration worker (account creation, nickname,
                        avatar, player-ID, club join) + ops scripts + flow modules
-login-box/            Login / session worker (login, join verification, native
-                       socket decoder, session recovery) + ops scripts + tests
 liveview-control/     WebSocket live-view + remote-control server (JPEG/H.264
                        streaming, SendInput mouse/keyboard injection, supervisor)
 ```
@@ -20,7 +18,7 @@ liveview-control/     WebSocket live-view + remote-control server (JPEG/H.264
   live‑view/control server, and the operational PowerShell/batch scripts.
 - Configuration templates (`.env.example`) and documentation (`README.md`,
   `CDP_SETUP.md`, setup notes) for each box.
-- Unit tests and their small fixtures (login box).
+- Unit tests and their small fixtures.
 
 ## What is intentionally excluded (and why)
 - **Secrets** — real `.env` files, API keys and credentials are NOT included.
