@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Runtime logs and worker output
+*.log
+worker_startup_stdout.log
+worker_startup_stderr.log
+
+# WebView2 runtime profiles/cache
+webview2_data/
+webview2_profiles/
+
+# Local configuration
+.env
+
+# Debug captures and recordings
+debug_*.png
+debug_*.txt
+IMG_*.MP4
+screenshots/_full_screen.png
+

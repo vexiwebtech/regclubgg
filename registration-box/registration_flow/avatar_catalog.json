@@ -1,0 +1,575 @@
+{
+  "_note": "ClubGG selectable avatar catalog. Submit as p=16 to api.clubggnet.com/ggpass with avatar_ty=<avatar_ty>&avatar_no=<avatar_no>. Captured 2026-10-18 via MITM.",
+  "submit_endpoint": "POST https://api.clubggnet.com/ggpass (p=16)",
+  "captured": "2026-10-18",
+  "count": 70,
+  "categories": [
+    "POKER_PLAYERS",
+    "FISH_CHARACTERS",
+    "LUCKY_CHARM",
+    "GAMING_GODS",
+    "HISTORIC_FIGURES"
+  ],
+  "avatars": [
+    {
+      "avatar_no": 258216,
+      "avatar_ty": 1,
+      "name": "Andrew",
+      "category": "POKER_PLAYERS",
+      "order": 201,
+      "url": "https://avatar.good-game-service.com/default/b7e76a46b6b54094b5f86a6904ebd879"
+    },
+    {
+      "avatar_no": 258219,
+      "avatar_ty": 1,
+      "name": "Barry",
+      "category": "POKER_PLAYERS",
+      "order": 202,
+      "url": "https://avatar.good-game-service.com/default/0035f891721149ad8de9c733774aaff9"
+    },
+    {
+      "avatar_no": 258217,
+      "avatar_ty": 1,
+      "name": "Billy",
+      "category": "POKER_PLAYERS",
+      "order": 203,
+      "url": "https://avatar.good-game-service.com/default/dd49e3709a244485baa2033294030e01"
+    },
+    {
+      "avatar_no": 258214,
+      "avatar_ty": 1,
+      "name": "Brian",
+      "category": "POKER_PLAYERS",
+      "order": 204,
+      "url": "https://avatar.good-game-service.com/default/b38dd56933db4c3aa8537de8046fbacb"
+    },
+    {
+      "avatar_no": 19,
+      "avatar_ty": 1,
+      "name": "Danny",
+      "category": "POKER_PLAYERS",
+      "order": 205,
+      "url": "https://avatar.good-game-service.com/default/1a9c5bce0a4b4ea9a9b7da970869b65f"
+    },
+    {
+      "avatar_no": 258211,
+      "avatar_ty": 1,
+      "name": "Elizabeth",
+      "category": "POKER_PLAYERS",
+      "order": 206,
+      "url": "https://avatar.good-game-service.com/default/b4ca7c8a3b43472fa20d2251928c8bfd"
+    },
+    {
+      "avatar_no": 258215,
+      "avatar_ty": 1,
+      "name": "Jackson",
+      "category": "POKER_PLAYERS",
+      "order": 207,
+      "url": "https://avatar.good-game-service.com/default/43a8c406597540c2bf34e875da5a439c"
+    },
+    {
+      "avatar_no": 258213,
+      "avatar_ty": 1,
+      "name": "Jacky",
+      "category": "POKER_PLAYERS",
+      "order": 208,
+      "url": "https://avatar.good-game-service.com/default/90b28c9e6b1543f6984d1a8081af4c82"
+    },
+    {
+      "avatar_no": 18,
+      "avatar_ty": 1,
+      "name": "Jake",
+      "category": "POKER_PLAYERS",
+      "order": 209,
+      "url": "https://avatar.good-game-service.com/default/f796af8bab0340439ab4249da9716821"
+    },
+    {
+      "avatar_no": 17,
+      "avatar_ty": 1,
+      "name": "John",
+      "category": "POKER_PLAYERS",
+      "order": 210,
+      "url": "https://avatar.good-game-service.com/default/aaf5a1fcfd794dde945386e5704d702e"
+    },
+    {
+      "avatar_no": 20,
+      "avatar_ty": 1,
+      "name": "Ken",
+      "category": "POKER_PLAYERS",
+      "order": 211,
+      "url": "https://avatar.good-game-service.com/default/85129226b65d4431ad09c3d670ca7eba"
+    },
+    {
+      "avatar_no": 13,
+      "avatar_ty": 1,
+      "name": "Kitty",
+      "category": "POKER_PLAYERS",
+      "order": 212,
+      "url": "https://avatar.good-game-service.com/default/ebc031de874f41978a674530df853e9a"
+    },
+    {
+      "avatar_no": 12,
+      "avatar_ty": 1,
+      "name": "Max",
+      "category": "POKER_PLAYERS",
+      "order": 213,
+      "url": "https://avatar.good-game-service.com/default/ef2aaab1231c48e0b9e92bdc4be34a9c"
+    },
+    {
+      "avatar_no": 258212,
+      "avatar_ty": 1,
+      "name": "Melissa",
+      "category": "POKER_PLAYERS",
+      "order": 214,
+      "url": "https://avatar.good-game-service.com/default/c42facb4562c471e90a03fc3b5f0d9eb"
+    },
+    {
+      "avatar_no": 11,
+      "avatar_ty": 1,
+      "name": "Oscar",
+      "category": "POKER_PLAYERS",
+      "order": 215,
+      "url": "https://avatar.good-game-service.com/default/509f3a6d850740dfab64e3de62ec2412"
+    },
+    {
+      "avatar_no": 15,
+      "avatar_ty": 1,
+      "name": "Paul",
+      "category": "POKER_PLAYERS",
+      "order": 216,
+      "url": "https://avatar.good-game-service.com/default/63bfa013684c4fd8b0e85ff3093e302c"
+    },
+    {
+      "avatar_no": 16,
+      "avatar_ty": 1,
+      "name": "Robert",
+      "category": "POKER_PLAYERS",
+      "order": 217,
+      "url": "https://avatar.good-game-service.com/default/4aa8d8b5b90b428bb23ca8cb71f06914"
+    },
+    {
+      "avatar_no": 258218,
+      "avatar_ty": 1,
+      "name": "Sean",
+      "category": "POKER_PLAYERS",
+      "order": 218,
+      "url": "https://avatar.good-game-service.com/default/946c7b80c44848e7bea3c4212f5c3ecc"
+    },
+    {
+      "avatar_no": 258209,
+      "avatar_ty": 1,
+      "name": "Shana",
+      "category": "POKER_PLAYERS",
+      "order": 219,
+      "url": "https://avatar.good-game-service.com/default/d42a2402007e402e9771b773d6d56dd6"
+    },
+    {
+      "avatar_no": 258210,
+      "avatar_ty": 1,
+      "name": "Tina",
+      "category": "POKER_PLAYERS",
+      "order": 220,
+      "url": "https://avatar.good-game-service.com/default/39fc224fb68f442b8f59a97aaa512064"
+    },
+    {
+      "avatar_no": 14,
+      "avatar_ty": 1,
+      "name": "Tom",
+      "category": "POKER_PLAYERS",
+      "order": 221,
+      "url": "https://avatar.good-game-service.com/default/62c296a461f54e76abde7966984bd6ef"
+    },
+    {
+      "avatar_no": 3164164,
+      "avatar_ty": 1,
+      "name": "Fish",
+      "category": "FISH_CHARACTERS",
+      "order": 301,
+      "url": "https://avatar.good-game-service.com/default/34e4767fedb9ba12ee3bec0ed1c9a36a"
+    },
+    {
+      "avatar_no": 3164165,
+      "avatar_ty": 1,
+      "name": "Shrimp",
+      "category": "FISH_CHARACTERS",
+      "order": 302,
+      "url": "https://avatar.good-game-service.com/default/1179db80bf501db3b6cacad55c4a4732"
+    },
+    {
+      "avatar_no": 3164160,
+      "avatar_ty": 1,
+      "name": "Crab",
+      "category": "FISH_CHARACTERS",
+      "order": 303,
+      "url": "https://avatar.good-game-service.com/default/88de94c90c246b3544bd7e7aff59805e"
+    },
+    {
+      "avatar_no": 3164166,
+      "avatar_ty": 1,
+      "name": "Turtle",
+      "category": "FISH_CHARACTERS",
+      "order": 304,
+      "url": "https://avatar.good-game-service.com/default/bcb264dcf1b294dbe25ca5a1020d3a78"
+    },
+    {
+      "avatar_no": 3164163,
+      "avatar_ty": 1,
+      "name": "Octopus",
+      "category": "FISH_CHARACTERS",
+      "order": 305,
+      "url": "https://avatar.good-game-service.com/default/aac6e1bfb1d313f77786dc87b7f730c7"
+    },
+    {
+      "avatar_no": 3164161,
+      "avatar_ty": 1,
+      "name": "Dolphin",
+      "category": "FISH_CHARACTERS",
+      "order": 306,
+      "url": "https://avatar.good-game-service.com/default/0624b9d8bea653a21994cf51de8818fa"
+    },
+    {
+      "avatar_no": 3164167,
+      "avatar_ty": 1,
+      "name": "Whale",
+      "category": "FISH_CHARACTERS",
+      "order": 307,
+      "url": "https://avatar.good-game-service.com/default/2b770907edb9159bf02e7e7fc097c7c4"
+    },
+    {
+      "avatar_no": 3164162,
+      "avatar_ty": 1,
+      "name": "Shark",
+      "category": "FISH_CHARACTERS",
+      "order": 308,
+      "url": "https://avatar.good-game-service.com/default/ba3fb1ef48e695f1e056dbb8631e0b37"
+    },
+    {
+      "avatar_no": 37,
+      "avatar_ty": 1,
+      "name": "Bag of Luck",
+      "category": "LUCKY_CHARM",
+      "order": 401,
+      "url": "https://avatar.good-game-service.com/default/9f8281b73124489b9a8076294addde7b"
+    },
+    {
+      "avatar_no": 31,
+      "avatar_ty": 1,
+      "name": "Basket of Coins",
+      "category": "LUCKY_CHARM",
+      "order": 402,
+      "url": "https://avatar.good-game-service.com/default/1f681893fc634abdad272fb454c37fe8"
+    },
+    {
+      "avatar_no": 39,
+      "avatar_ty": 1,
+      "name": "DalaHorse",
+      "category": "LUCKY_CHARM",
+      "order": 403,
+      "url": "https://avatar.good-game-service.com/default/ca8ea0371a4c4ab59edeef20efdffadf"
+    },
+    {
+      "avatar_no": 32,
+      "avatar_ty": 1,
+      "name": "Daruma Doll",
+      "category": "LUCKY_CHARM",
+      "order": 404,
+      "url": "https://avatar.good-game-service.com/default/9cff480c1cb540318782ba770f257fef"
+    },
+    {
+      "avatar_no": 33,
+      "avatar_ty": 1,
+      "name": "Four Leaf Clover",
+      "category": "LUCKY_CHARM",
+      "order": 405,
+      "url": "https://avatar.good-game-service.com/default/49f78504a6724970882bb185f8da81b3"
+    },
+    {
+      "avatar_no": 34,
+      "avatar_ty": 1,
+      "name": "Golden Buddha",
+      "category": "LUCKY_CHARM",
+      "order": 406,
+      "url": "https://avatar.good-game-service.com/default/86ac7a0694474cd3b0d117348a24d27a"
+    },
+    {
+      "avatar_no": 35,
+      "avatar_ty": 1,
+      "name": "Horseshoe",
+      "category": "LUCKY_CHARM",
+      "order": 407,
+      "url": "https://avatar.good-game-service.com/default/1bbba98986d8459794f4e96f90cc0558"
+    },
+    {
+      "avatar_no": 36,
+      "avatar_ty": 1,
+      "name": "Lucky Emblem",
+      "category": "LUCKY_CHARM",
+      "order": 408,
+      "url": "https://avatar.good-game-service.com/default/a778f18d675447e192bcfe05309a1aeb"
+    },
+    {
+      "avatar_no": 38,
+      "avatar_ty": 1,
+      "name": "Maneki neko",
+      "category": "LUCKY_CHARM",
+      "order": 409,
+      "url": "https://avatar.good-game-service.com/default/029e86d91f0c4b1184527b9c96d02359"
+    },
+    {
+      "avatar_no": 40,
+      "avatar_ty": 1,
+      "name": "Wise Owl",
+      "category": "LUCKY_CHARM",
+      "order": 410,
+      "url": "https://avatar.good-game-service.com/default/05a8a049403e401c90ed06ad5d5de3f2"
+    },
+    {
+      "avatar_no": 1,
+      "avatar_ty": 1,
+      "name": "King of Spades",
+      "category": "GAMING_GODS",
+      "order": 501,
+      "url": "https://avatar.good-game-service.com/default/e70baed7ef93490b8c84f60eedf5db24"
+    },
+    {
+      "avatar_no": 2,
+      "avatar_ty": 1,
+      "name": "King of Diamonds",
+      "category": "GAMING_GODS",
+      "order": 502,
+      "url": "https://avatar.good-game-service.com/default/bcad1bb3ca184284986d71c886660cf6"
+    },
+    {
+      "avatar_no": 3,
+      "avatar_ty": 1,
+      "name": "King of Hearts",
+      "category": "GAMING_GODS",
+      "order": 503,
+      "url": "https://avatar.good-game-service.com/default/f8c5069ee34a4942bc8488a2841c8417"
+    },
+    {
+      "avatar_no": 4,
+      "avatar_ty": 1,
+      "name": "King of Clubs",
+      "category": "GAMING_GODS",
+      "order": 504,
+      "url": "https://avatar.good-game-service.com/default/521929b2abd844a49813f98ac792691c"
+    },
+    {
+      "avatar_no": 6,
+      "avatar_ty": 1,
+      "name": "Queen of Spades",
+      "category": "GAMING_GODS",
+      "order": 505,
+      "url": "https://avatar.good-game-service.com/default/a92655a447f54812b7ad96a7cac884b1"
+    },
+    {
+      "avatar_no": 7,
+      "avatar_ty": 1,
+      "name": "Queen of Diamonds",
+      "category": "GAMING_GODS",
+      "order": 506,
+      "url": "https://avatar.good-game-service.com/default/de45e4892b784e9093d0eb66165f499f"
+    },
+    {
+      "avatar_no": 8,
+      "avatar_ty": 1,
+      "name": "Queen of Hearts",
+      "category": "GAMING_GODS",
+      "order": 507,
+      "url": "https://avatar.good-game-service.com/default/8e96634677c24394825d78cefa16ee46"
+    },
+    {
+      "avatar_no": 9,
+      "avatar_ty": 1,
+      "name": "Queen of Clubs",
+      "category": "GAMING_GODS",
+      "order": 508,
+      "url": "https://avatar.good-game-service.com/default/d935251002664d57af551544e43e64a1"
+    },
+    {
+      "avatar_no": 10,
+      "avatar_ty": 1,
+      "name": "One Eyed Jack",
+      "category": "GAMING_GODS",
+      "order": 509,
+      "url": "https://avatar.good-game-service.com/default/3a1b1be26c5644f9b9d7220a48f67f94"
+    },
+    {
+      "avatar_no": 5,
+      "avatar_ty": 1,
+      "name": "Joker",
+      "category": "GAMING_GODS",
+      "order": 510,
+      "url": "https://avatar.good-game-service.com/default/24c7190ba19a48c483b75f3891ce58d4"
+    },
+    {
+      "avatar_no": 100,
+      "avatar_ty": 1,
+      "name": "Fortuna",
+      "category": "GAMING_GODS",
+      "order": 511,
+      "url": "https://avatar.good-game-service.com/default/13fb79725ec246b98513fa40581b6e0a"
+    },
+    {
+      "avatar_no": 103,
+      "avatar_ty": 1,
+      "name": "Hermes",
+      "category": "GAMING_GODS",
+      "order": 512,
+      "url": "https://avatar.good-game-service.com/default/d8d6e8f5e3c54d1ba2a1f3affd11d9e7"
+    },
+    {
+      "avatar_no": 104,
+      "avatar_ty": 1,
+      "name": "Odin",
+      "category": "GAMING_GODS",
+      "order": 513,
+      "url": "https://avatar.good-game-service.com/default/de0e9423394c4cadbdad318a2b790bad"
+    },
+    {
+      "avatar_no": 101,
+      "avatar_ty": 1,
+      "name": "Pluto",
+      "category": "GAMING_GODS",
+      "order": 514,
+      "url": "https://avatar.good-game-service.com/default/5c206a7639bf43c4ba66550985c5c1ec"
+    },
+    {
+      "avatar_no": 102,
+      "avatar_ty": 1,
+      "name": "Thoth",
+      "category": "GAMING_GODS",
+      "order": 515,
+      "url": "https://avatar.good-game-service.com/default/d5ff54101eb44fc79ebf69ec6ef7d38c"
+    },
+    {
+      "avatar_no": 38502,
+      "avatar_ty": 1,
+      "name": "Confucius",
+      "category": "HISTORIC_FIGURES",
+      "order": 601,
+      "url": "https://avatar.good-game-service.com/default/63d1ba49829341609ec97ab6980999e9"
+    },
+    {
+      "avatar_no": 107,
+      "avatar_ty": 1,
+      "name": "Newton",
+      "category": "HISTORIC_FIGURES",
+      "order": 602,
+      "url": "https://avatar.good-game-service.com/default/20f1ebe78196421bb124678b40678214"
+    },
+    {
+      "avatar_no": 38509,
+      "avatar_ty": 1,
+      "name": "Shakespeare",
+      "category": "HISTORIC_FIGURES",
+      "order": 603,
+      "url": "https://avatar.good-game-service.com/default/828663bf69a3404aa2377213d275e7a5"
+    },
+    {
+      "avatar_no": 38503,
+      "avatar_ty": 1,
+      "name": "Fukuzawa Yukichi",
+      "category": "HISTORIC_FIGURES",
+      "order": 604,
+      "url": "https://avatar.good-game-service.com/default/9cc676571ff0409b9d5dcba2b93100ec"
+    },
+    {
+      "avatar_no": 38511,
+      "avatar_ty": 1,
+      "name": "Julio Arhentino Roca",
+      "category": "HISTORIC_FIGURES",
+      "order": 605,
+      "url": "https://avatar.good-game-service.com/default/4a94d1ac63424cbb9f76c8cb8a92909b"
+    },
+    {
+      "avatar_no": 38510,
+      "avatar_ty": 1,
+      "name": "Ruy Barbosa",
+      "category": "HISTORIC_FIGURES",
+      "order": 606,
+      "url": "https://avatar.good-game-service.com/default/e8c75509fb194f2b871eeaf159a8f6f1"
+    },
+    {
+      "avatar_no": 38508,
+      "avatar_ty": 1,
+      "name": "Brothers Grimm",
+      "category": "HISTORIC_FIGURES",
+      "order": 607,
+      "url": "https://avatar.good-game-service.com/default/ea7256ce73f643be8fb4180a283ac1e4"
+    },
+    {
+      "avatar_no": 38505,
+      "avatar_ty": 1,
+      "name": "Nellie Melba",
+      "category": "HISTORIC_FIGURES",
+      "order": 608,
+      "url": "https://avatar.good-game-service.com/default/be7a36b0556f476db4ab1d621399deea"
+    },
+    {
+      "avatar_no": 38504,
+      "avatar_ty": 1,
+      "name": "Gandhi",
+      "category": "HISTORIC_FIGURES",
+      "order": 609,
+      "url": "https://avatar.good-game-service.com/default/0d28ade6e03e4a4db116073ab8541b7b"
+    },
+    {
+      "avatar_no": 105,
+      "avatar_ty": 1,
+      "name": "Martin Luther King Jr.",
+      "category": "HISTORIC_FIGURES",
+      "order": 610,
+      "url": "https://avatar.good-game-service.com/default/e722416bd2a64e67b87e283699156814"
+    },
+    {
+      "avatar_no": 38507,
+      "avatar_ty": 1,
+      "name": "Winston Churchill",
+      "category": "HISTORIC_FIGURES",
+      "order": 611,
+      "url": "https://avatar.good-game-service.com/default/54983174625b4bd4a520190389cae899"
+    },
+    {
+      "avatar_no": 106,
+      "avatar_ty": 1,
+      "name": "Einstein",
+      "category": "HISTORIC_FIGURES",
+      "order": 612,
+      "url": "https://avatar.good-game-service.com/default/e3ebf9482cc54c488bcce8e0f422ff49"
+    },
+    {
+      "avatar_no": 108,
+      "avatar_ty": 1,
+      "name": "John Forbes Nash Jr.",
+      "category": "HISTORIC_FIGURES",
+      "order": 613,
+      "url": "https://avatar.good-game-service.com/default/65195db7e9894256a9a4c75d943d6286"
+    },
+    {
+      "avatar_no": 109,
+      "avatar_ty": 1,
+      "name": "John von Neumann",
+      "category": "HISTORIC_FIGURES",
+      "order": 614,
+      "url": "https://avatar.good-game-service.com/default/2d546e182c9a4ad6aef14b10334d3574"
+    },
+    {
+      "avatar_no": 2652886,
+      "avatar_ty": 1,
+      "name": "Marie Curie",
+      "category": "HISTORIC_FIGURES",
+      "order": 615,
+      "url": "https://avatar.good-game-service.com/default/00009e21cc2ddc53bd6300d557986f74"
+    },
+    {
+      "avatar_no": 38506,
+      "avatar_ty": 1,
+      "name": "Terry Fox",
+      "category": "HISTORIC_FIGURES",
+      "order": 616,
+      "url": "https://avatar.good-game-service.com/default/dc13db83062545a484df1769d56668b5"
+    }
+  ]
+}

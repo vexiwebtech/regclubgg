@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>ClubGG Live View (Phase 2.6 Step 1)</title>
+<style>html,body{margin:0;height:100%;background:#0b0b0d;overflow:hidden;font-family:system-ui}
+#v{width:100vw;height:100vh;object-fit:contain;display:block}
+#s{position:fixed;top:8px;left:8px;color:#9fe;background:#0008;padding:4px 8px;border-radius:6px;font-size:12px}</style>
+</head><body>
+<img id="v" alt="live"><div id="s">connecting…</div>
+<script>
+// Step 1 view-only. URL: viewer.html?ws=ws://127.0.0.1:8765  (prod: wss://.../stream?token=…)
+const q=new URLSearchParams(location.search);
+const url=q.get('ws')||('ws://'+location.hostname+':8765');
+const img=document.getElementById('v'), s=document.getElementById('s');
+let n=0,t=Date.now(),fps=0;
+function connect(){
+  const ws=new WebSocket(url); ws.binaryType='blob';
+  ws.onopen=()=>s.textContent='live';
+  ws.onclose=()=>{s.textContent='disconnected — retrying…';setTimeout(connect,1500);};
+  ws.onerror=()=>ws.close();
+  ws.onmessage=e=>{
+    const u=URL.createObjectURL(e.data);
+    img.onload=()=>URL.revokeObjectURL(u); img.src=u;
+    n++; const now=Date.now(); if(now-t>1000){fps=n;n=0;t=now;s.textContent='live · '+fps+' fps';}
+  };
+}
+connect();
+</script></body></html>

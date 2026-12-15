@@ -1,0 +1,63 @@
+{
+  "scenario": "bb direct login without verification code",
+  "login_confirmed": true,
+  "verification_prompt_required": false,
+  "verification_code_submitted": false,
+  "device_profile_preserved": true,
+  "raw_secrets_saved": false,
+  "timeline": [
+    {
+      "path": "/v1/onepass/auth/remembered-login",
+      "http_status": 200,
+      "request_keys": [],
+      "access_token_present": false
+    },
+    {
+      "path": "/v1/onepass/auth/passkeys/authenticate",
+      "http_status": 422,
+      "request_keys": [
+        "brandId"
+      ],
+      "access_token_present": false
+    },
+    {
+      "path": "/v1/onepass/auth/methods",
+      "http_status": 200,
+      "request_keys": [
+        "brandId",
+        "siteId",
+        "recaptchaToken",
+        "action",
+        "email"
+      ],
+      "access_token_present": false
+    },
+    {
+      "path": "/v1/onepass/auth/login",
+      "http_status": 201,
+      "request_keys": [
+        "brandId",
+        "siteId",
+        "password",
+        "actionToken",
+        "email"
+      ],
+      "access_token_present": true
+    },
+    {
+      "path": "/v1/onepass/additional-infos",
+      "http_status": 200,
+      "request_keys": [],
+      "access_token_present": false
+    },
+    {
+      "path": "/v1/onepass/auth/finalize-additional",
+      "http_status": 201,
+      "request_keys": [
+        "brandId",
+        "siteId"
+      ],
+      "access_token_present": true
+    }
+  ]
+}

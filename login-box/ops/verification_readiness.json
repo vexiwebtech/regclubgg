@@ -1,0 +1,38 @@
+{
+  "checked_at_utc": "2026-10-23T01:55:51.667821+00:00",
+  "unit_tests": {
+    "passed": 68,
+    "failed": 0
+  },
+  "elevated_setup_ready": true,
+  "mitm_loopback_smoke": {
+    "tls_verified": true,
+    "upstream_authentication": true,
+    "session_bound_evidence": true,
+    "secret_redaction": true
+  },
+  "dashboard_api": {
+    "exact_worker_headers_accepted": true,
+    "pending_tasks_http_status": 200,
+    "queued_tasks": 0
+  },
+  "realtime": {
+    "websocket_connected": true,
+    "task_subscription_status": "ok",
+    "postgres_subscription_confirmed": true
+  },
+  "saved_live_join": {
+    "verified": true,
+    "club_code": "924529",
+    "scope": "capture_attempt",
+    "gap_bytes": 0
+  },
+  "unverified": [
+    "real_dashboard_proxy_route",
+    "fresh_dashboard_triggered_login_and_join",
+    "dashboard_status_write_and_result_persistence",
+    "admin_approval_workflow"
+  ],
+  "database_schema_inspection": "access_denied",
+  "worker_started_by_this_check": false
+}

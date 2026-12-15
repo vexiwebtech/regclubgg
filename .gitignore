@@ -1,0 +1,25 @@
+# Secrets — never commit real credentials
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Runtime / logs / captures
+*.log
+webview2_data/
+webview2_profiles/
+debug_*.png
+debug_*.txt
+screenshots/
+*.etl
+*.pcapng
+*.jsonl
+
+# ClubGG client binaries (not part of this codebase)
+*.dll
+*.exe
+ClubGG_Data/

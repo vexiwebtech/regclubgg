@@ -1,0 +1,23 @@
+﻿{
+  "ready": true,
+  "checks": {
+    "windows": true,
+    "administrator": true,
+    "api_configured": true,
+    "mitm_enabled": true,
+    "native_capture_enabled": true,
+    "dashboard_proxy_enabled": true,
+    "dashboard_proxy_required": true,
+    "mitmdump_installed": true,
+    "launcher_installed": true,
+    "capture_helper_installed": true,
+    "native_decoder_build_matches": true,
+    "mitm_signing_key_present": true,
+    "mitm_ca_trusted": true,
+    "login_coordinates_present": true,
+    "join_coordinates_present": true
+  },
+  "failed_checks": [],
+  "network_proxy_route_tested": false,
+  "dashboard_trigger_tested": false
+}

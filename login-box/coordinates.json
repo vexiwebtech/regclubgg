@@ -1,0 +1,126 @@
+{
+  "window": {
+    "client_width": 418,
+    "client_height": 780,
+    "note": "Positions are pixels inside the ClubGG window's client area (incl. its own drawn title bar). Re-record if the window size changes."
+  },
+  "login": {
+    "signin_button": {
+      "x": 208,
+      "y": 685,
+      "label": "Sign In button recaptured on migrated server"
+    },
+    "login_email_field": {
+      "x": 165,
+      "y": 364,
+      "label": "Login email field"
+    },
+    "login_email_next": {
+      "x": 176,
+      "y": 312,
+      "label": "Next after email button recaptured on migrated server"
+    },
+    "login_password_field": {
+      "x": 104,
+      "y": 345,
+      "label": "Login password field"
+    },
+    "login_password_next": {
+      "x": 226,
+      "y": 332,
+      "label": "Next after password button recaptured on migrated server"
+    },
+    "promo_dont_show_today": {
+      "x": 23,
+      "y": 167,
+      "label": "Don't show today checkbox recaptured on migrated server"
+    },
+    "promo_dismiss": {
+      "x": 254,
+      "y": 120,
+      "label": "blank dimmed area ABOVE the promotion (dismiss) button recaptured on migrated server"
+    },
+    "dont_ask_again_checkbox": {
+      "x": 25,
+      "y": 362,
+      "label": "Don't ask again on this device checkbox button recaptured on migrated server"
+    },
+    "login_resend_code": {
+      "x": 258,
+      "y": 473,
+      "label": "Resend code button recaptured on migrated server"
+    },
+    "login_code_first_box": {
+      "x": 68,
+      "y": 316,
+      "label": "first verification code box button recaptured on migrated server"
+    },
+    "promo_confirm": {
+      "x": 198,
+      "y": 741,
+      "label": "Confirm button on promotion carousel page 2 (not a promotion link) button recaptured on migrated server"
+    }
+  },
+  "club": {
+    "search_club_field": {
+      "x": 166,
+      "y": 147,
+      "label": "'Search Club' field on the home screen"
+    },
+    "club_id_field": {
+      "x": 171,
+      "y": 153,
+      "label": "Club ID entry field"
+    },
+    "club_id_confirm": {
+      "x": 146,
+      "y": 738,
+      "label": "Confirm button after typing the Club ID"
+    },
+    "ref_id_field": {
+      "x": 132,
+      "y": 236,
+      "label": "Referrer ID field (F8 if absent)"
+    },
+    "ref_id_confirm": {
+      "x": 140,
+      "y": 745,
+      "label": "Confirm button after typing the Ref ID (F8 if absent)"
+    },
+    "search_button": {
+      "x": 147,
+      "y": 735,
+      "label": "'Search' button"
+    },
+    "join_club_button": {
+      "x": 147,
+      "y": 735,
+      "label": "'Join' button on the club result"
+    },
+    "join_final_confirm": {
+      "x": 147,
+      "y": 735,
+      "label": "Final 'Confirm' after Join"
+    }
+  },
+  "not_recorded": {
+    "login": [
+      "login_code_first_box",
+      "login_verify_button"
+    ],
+    "club": [
+      "enter_club_button"
+    ],
+    "register": "all",
+    "keypad": "all"
+  },
+  "notes": [
+    "promo_dismiss sits over the Search Club field: only click it when the promotion pop-up is showing.",
+    "Club confirm/search/join/final-confirm all use the same bottom button area (~y 718-745).",
+    "After login ClubGG excludes its window from screen capture, so image checks cannot see it on those screens."
+  ],
+  "sources": [
+    "coord_capture/login_20261022_044754/coords_final.json",
+    "coord_capture/club_20261022_052220/coords.json"
+  ]
+}
