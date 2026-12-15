@@ -14,7 +14,7 @@ webview2_data/
 webview2_profiles/
 debug_*.png
 debug_*.txt
-screenshots/
+screenshots/_full_screen.png
 *.etl
 *.pcapng
 *.jsonl
