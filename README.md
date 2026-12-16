@@ -1,8 +1,10 @@
 # ClubGG Bot — Full Source Handover
 
-This repository contains the complete source code for the ClubGG automation system:
-the **registration** bot, the **login/session** bot, and the **live‑view & control**
-server. Full source and all rights are transferred with this handover.
+This repository contains the complete source code for the ClubGG **registration**
+bot and the **live‑view & control** server. Full source and all rights are
+transferred with this handover. (The registration worker still carries
+login / session / club-join code for compatibility with older entrypoints, but the
+standalone login/session box is not part of this repository.)
 
 ## Repository structure
 
@@ -18,7 +20,7 @@ liveview-control/     WebSocket live-view + remote-control server (JPEG/H.264
   live‑view/control server, and the operational PowerShell/batch scripts.
 - Configuration templates (`.env.example`) and documentation (`README.md`,
   `CDP_SETUP.md`, setup notes) for each box.
-- Unit tests and their small fixtures.
+- An offline registration unit-test suite (`registration-box/tests/`).
 
 ## What is intentionally excluded (and why)
 - **Secrets** — real `.env` files, API keys and credentials are NOT included.
@@ -50,6 +52,20 @@ liveview-control/     WebSocket live-view + remote-control server (JPEG/H.264
    that display for the click coordinates to be valid.
 6. **Console session** — for unattended runs the bot must run on the machine
    console session (see `ops/` console/return-to-console scripts).
+
+## Running the tests
+
+The registration worker ships an offline unit-test suite (no ClubGG client,
+display or network required):
+
+```
+cd registration-box
+python -m unittest discover -s tests
+```
+
+It covers nickname normalization/generation, dashboard-field normalizers
+(verification code, player-ID, country), proxy-string parsing, and the MITM
+result-addon helpers. See `registration-box/tests/README.md` for details.
 
 ## Live‑view & control server (`liveview-control/`)
 

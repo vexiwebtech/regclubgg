@@ -10,7 +10,7 @@ Detection reads the decrypted MITM onepass capture via
 clubgg_bot.read_registration_verification_state() -- join.ggpass.com/v1/onepass/
 verification-codes/verify (200 = accepted, 422 UNMATCHED_VERIFICATION_CODE = rejected,
 422 EXPIRE* = expired, 429 = rate_limited) and .../send (200 w/ onepassVerificationCodeId
-= code_sent). Captured fingerprints + paths: clubgg-registration-onepass-contract memory.
+= code_sent).
 
 The actual ClubGG interactions (click first code box + type, click the in-app resend,
 detect the screen advancing) are passed in as callbacks from interaction.py so all the

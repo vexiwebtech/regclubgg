@@ -2997,7 +2997,7 @@ def read_code_verdict(since_ts=0.0):
 
 # Registration email-code verification (join.ggpass.com onepass). Fingerprint of the
 # rejected-code server error, shared with login's EMAIL_CODE_REJECTED (login_verification.py);
-# captured 2026-11-24 (see clubgg-registration-onepass-contract memory).
+# captured 2026-11-24.
 REG_VERIFY_REJECTED_FP = "abbb8e050426520c"
 
 
